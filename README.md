@@ -52,3 +52,7 @@ plus the `at-main`/`ubid-main` cookies (names vary by region).
 Treat that file like a password: it is full access to your Amazon account. The
 `.gitignore` here excludes it. This is not an official Amazon API; it may change or
 break without notice, and heavy parallel downloads can get the session throttled.
+
+## License
+
+MIT (see `LICENSE`).
