@@ -1,0 +1,7 @@
+# never commit credentials or personal file lists
+*cookies*.json
+*.tsv
+*.log
+.partial/
+__pycache__/
+*.pyc
